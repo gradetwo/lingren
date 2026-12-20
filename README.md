@@ -1,5 +1,7 @@
 # Lingren
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 <p align="center">
   <img src="branding/logo-h-manual.svg" width="520" alt="Lingren horizontal lockup">
 </p>
@@ -29,4 +31,4 @@ Phases 0, 1 and 2 are complete and measured. Remaining: Mac MPS measurement (tri
 
 ## License
 
-This repository's own content is MIT licensed, see [LICENSE](LICENSE). Model code and weights follow their own licenses: SoulX-Singer and VocalRender are both Apache-2.0, see §10 of the design document.
+This repository's own content is MITNC-1.0 licensed, see [LICENSE](LICENSE). Model code and weights follow their own licenses: SoulX-Singer and VocalRender are both Apache-2.0, see §10 of the design document.
